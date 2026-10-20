@@ -1,6 +1,6 @@
 ﻿using Microsoft.Data.SqlClient;
 using System.ServiceModel;
-using QBIntegrationDemo.DTOs; // RaymarInventoryDBContext
+using QBIntegrationDemo.DTOs; // AppDbContext
 
 namespace QBIntegrationDemo.Services
 {

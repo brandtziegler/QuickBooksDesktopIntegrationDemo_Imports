@@ -6,7 +6,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using QBIntegrationDemo.Models;
 
-using QBIntegrationDemo.DTOs; // RaymarInventoryDBContext
+using QBIntegrationDemo.DTOs; // AppDbContext
 
 namespace QBIntegrationDemo.Services
 {

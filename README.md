@@ -1,5 +1,7 @@
 # QuickBooks Integration Demo (QBWC)
 
+> **Where this comes from:** extracted from **TaskFuel**, a work-order and invoicing platform for truck repair shops that I designed and built (ASP.NET Core, SQL Server, Azure, React Native). The full codebase is private; this repo shows the architecture.
+
 This repository is a clean, end-to-end demonstration of a QuickBooks Desktop (QBWC) integration, focused on real-world architecture rather than toy examples.
 
 It implements:
